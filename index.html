@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Nosivad Wiki has moved</title>
+  <script>
+    const oldPrefix = "/Nosivad-Launcher";
+    const path = window.location.pathname;
+    const suffix = path.startsWith(oldPrefix + "/") ? path.slice(oldPrefix.length + 1) : "";
+    const target = new URL("https://nosivadloa.github.io/Nosivad-Wiki/");
+    target.pathname += suffix;
+    target.search = window.location.search;
+    target.hash = window.location.hash;
+    window.location.replace(target.href);
+  </script>
+</head>
+<body>
+  <h1>Nosivad Wiki has moved</h1>
+  <p><a href="https://nosivadloa.github.io/Nosivad-Wiki/">Open the Nosivad Wiki</a></p>
+</body>
+</html>
